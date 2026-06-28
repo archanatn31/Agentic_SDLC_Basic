@@ -1,0 +1,7 @@
+{
+  "type": "brownfield",
+  "jiraId": "OAUTH-1002",
+  "requirement": "Add OAuth 2.0 authentication to existing user management system",
+  "source": "",
+  "existing_context": "User management system v1.0"
+}

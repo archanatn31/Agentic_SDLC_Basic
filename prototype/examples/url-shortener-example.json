@@ -1,0 +1,5 @@
+{
+  "jiraId": "SDLC_1000",
+  "requirement": "Build a scalable URL shortener service with APIs, persistence, and analytics.",
+  "source": "URL Shortener requirements.txt"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "greenfield",
+  "jiraId": "AUTH-1001",
+  "requirement": "Build a user authentication system with login, registration, and password reset",
+  "source": ""
+}
